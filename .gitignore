@@ -19,3 +19,16 @@ Thumbs.db
 
 # Spring Boot / App specific
 /application.properties
+
+# Gradle
+.gradle/
+build/
+
+# IDE
+*.iml
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
