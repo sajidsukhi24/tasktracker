@@ -1,0 +1,21 @@
+# Maven / Gradle build output
+/target/
+/build/
+
+# IntelliJ / Eclipse / VSCode IDE files
+/.idea/
+/.vscode/
+/*.iml
+/.classpath
+/.project
+/.settings/
+
+# OS-specific junk
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Spring Boot / App specific
+/application.properties
